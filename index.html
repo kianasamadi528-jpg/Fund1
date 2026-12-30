@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d5749"><meta name="description" content="سامانه آفلاین مدیریت صندوق خانوادگی مهر">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><title>صندوق خانوادگی مهر</title>
+</head>
+<body>
+  <header class="topbar"><div class="brand"><div class="logo">م</div><div><strong>صندوق خانوادگی مهر</strong><small>سامانه مدیریت صندوق</small></div></div><div class="top-actions"><span id="today"></span><button class="icon-btn" id="installBtn" hidden>نصب برنامه</button></div></header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"><nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span>داشبورد</span></button>
+      <button class="nav-item" data-page="members">♙ <span>مدیریت اعضا</span></button>
+      <button class="nav-item" data-page="shares">◷ <span>سهم‌های ماهانه</span></button>
+      <button class="nav-item" data-page="loans">↗ <span>مدیریت وام‌ها</span></button>
+      <button class="nav-item" data-page="transactions">⇄ <span>دریافت و پرداخت</span></button>
+      <button class="nav-item" data-page="reports">▤ <span>گزارش‌ها</span></button>
+      <button class="nav-item" data-page="backup">☁ <span>پشتیبان‌گیری</span></button>
+      <button class="nav-item" data-page="settings">⚙ <span>تنظیمات</span></button>
+    </nav><div class="sidebar-foot">نسخه آفلاین · Mehr Family Fund</div></aside>
+    <main id="main" class="main"><section id="page"></section></main>
+  </div>
+  <div id="modalRoot"></div><div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
